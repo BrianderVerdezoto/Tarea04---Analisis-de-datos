@@ -1,0 +1,24 @@
+TOP 20 PALABRAS MAS FRECUENTES
+
+the: 7861
+and: 5827
+i: 4709
+to: 4459
+of: 3623
+a: 2900
+he: 2541
+in: 2499
+that: 2439
+it: 2124
+was: 1874
+as: 1572
+we: 1526
+for: 1509
+is: 1502
+his: 1467
+me: 1446
+not: 1381
+you: 1381
+with: 1274
+
+Tiempo total: 7.11 segundos
